@@ -1,0 +1,36 @@
+{
+  "version": "fc27-1.0",
+  "navigation": {
+    "sbcTab": ".ut-tab-bar-item.icon-sbc, [data-testid='nav-sbc']",
+    "galleryTab": ".ut-tab-bar-item.icon-gallery, [data-testid='nav-gallery']",
+    "storeTab": ".ut-tab-bar-item.icon-store, [data-testid='nav-store']",
+    "clubTab": ".ut-tab-bar-item.icon-club, [data-testid='nav-club']"
+  },
+  "sbc": {
+    "challengeTile": ".ut-sbc-set-tile-view, .sbc-challenge-tile",
+    "submitButton": "button.call-to-action.sbc-submit, button[data-action='submit-sbc']",
+    "claimRewardButton": "button.call-to-action.claim-reward, .ut-sbc-reward-claim",
+    "squadSlotEmpty": ".ut-squad-slot-view.empty, .sbc-slot-empty",
+    "storageTab": ".ut-tab-item[data-tab='sbc-storage'], .sbc-storage-tab"
+  },
+  "packs": {
+    "openPackButton": "button.open-pack, .ut-store-pack-details-view button.currency",
+    "sendAllClubButton": "button.send-all-club, [data-action='send-all-club']",
+    "sendDupesStorageButton": "button.send-to-storage, [data-action='send-sbc-storage']",
+    "revealCardNode": ".ut-item-loaded .entityContainer, .pack-reveal-card"
+  },
+  "gallery": {
+    "categoryClubs": "[data-gallery-category='clubs'], .gallery-cat-clubs",
+    "categoryLeagues": "[data-gallery-category='leagues'], .gallery-cat-leagues",
+    "categoryRarities": "[data-gallery-category='rarities'], .gallery-cat-rarities",
+    "categoryCampaigns": "[data-gallery-category='campaigns'], .gallery-cat-campaigns",
+    "setTile": ".gallery-set-tile, [data-testid='gallery-set-card']",
+    "autoPopulateButton": "button[data-action='gallery-populate']",
+    "gradeButton": "button[data-action='gallery-grade'], button.gallery-grade-cta",
+    "regradeButton": "button[data-action='gallery-regrade'], button.gallery-regrade-cta",
+    "backButton": "button.ut-navigation-button-control"
+  },
+  "hud": {
+    "coinBalance": ".view-navbar-currency-coins"
+  }
+}

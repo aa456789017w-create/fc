@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">O7FC</string>
+    <string name="oled_saver_title">O7FC ACTIVE RUNNER</string>
+    <string name="oled_saver_stop">STOP</string>
+    <string name="oled_saver_wake">إظهار الشاشة</string>
+</resources>
